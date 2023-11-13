@@ -19,7 +19,7 @@ Welcome to the Sai-Web wiki!
 
 <div>
  <a href="https://www.youtube.com/watch?v=XKX499THRmw">
-    <img src="https://img.youtube.com/vi/XKX499THRmw/default.jpg" style="width:100%;">
+    <img src="https://img.youtube.com/vi/XKX499THRmw/default.jpg" style="width:100%;"></a>
 </div>
 
 [get in touch](mailto:saikalyan.akunuri@gmail.com)
